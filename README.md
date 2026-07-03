@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-This repository contains end-to-end Playwright tests for the Sauce Demo ecommerce site (https://www.saucedemo.com/). It is built using the Page Object Model and fixture-based test data to keep automation scalable and maintainable.
+This repository contains end-to-end Playwright tests for the Sauce Demo ecommerce site (https://www.saucedemo.com/). It uses Page Object Model and fixture-driven data for maintainable automation.
 
 ## Tech Stack
 
@@ -10,7 +10,7 @@ This repository contains end-to-end Playwright tests for the Sauce Demo ecommerc
 - Playwright Test
 - dotenv
 - Page Object Model (POM)
-- HTML Test Reports
+- HTML Reports
 
 ## Architecture
 
@@ -20,11 +20,11 @@ This project follows a modular test automation design:
 - 	ests/ contains Playwright tests organized by feature area.
 - ixtures/ contains data and reusable message definitions.
 - utils/ contains shared helper functions.
-- playwright.config.js configures Playwright behavior and reporting.
+- playwright.config.js configures Playwright test behavior and reporting.
 
 ## 📂 Project Structure
 
-`
+```text
 playwright-js-ecommernce/
 ├── .github/
 ├── fixtures/
@@ -48,7 +48,7 @@ playwright-js-ecommernce/
 ├── playwright.config.js
 ├── package.json
 └── README.md
-`
+```
 
 ## Test Coverage
 
@@ -56,26 +56,26 @@ The repository covers the following test scenarios:
 
 - Successful login with standard_user
 - Invalid login validation
-- Locked out user error handling
-- Adding a product to cart
-- Removing a product from cart
+- Locked out user handling
+- Adding a product to the cart
+- Removing a product from the cart
 - Completing checkout flow
 
 ## Key Features
 
-- Reusable Page Object Model implementation
+- Page Object Model implementation
 - Fixture-driven user and message data
-- Playwright built-in assertions and reporting
+- Playwright assertions and HTML reporting
 - Screenshot and trace capture for failures
-- .env configuration for environment values
+- Environment configuration via .env
 
 ## Design Principles
 
-- Use readable, maintainable automation code
+- Write readable, maintainable automation code
 - Keep test flows focused on business outcomes
-- Prefer high-level, UX-driven selectors
+- Use high-level, UX-driven selectors
 - Avoid hard-coded waits and XPath selectors
-- Keep project config and secrets separate from source code
+- Separate configuration from source code
 
 ## Setup
 
@@ -98,9 +98,3 @@ PASSWORD=secret_sauce
 `ash
 npx playwright test
 `
-
-## Notes
-
-- .env should not be committed.
-- 
-ode_modules/, 	est-results/, and playwright-report/ are ignored.
