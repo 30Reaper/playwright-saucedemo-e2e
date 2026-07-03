@@ -1,9 +1,7 @@
-
-# Playwright
-node_modules/
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
-/playwright/.auth/
-/playwright/.plan.md/
+node_modules/  
+test-results/  
+playwright-report/  
+.env  
+npm-debug.log*  
+.idea/  
+*.log  
